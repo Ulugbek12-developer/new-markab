@@ -1,0 +1,27 @@
+{
+  "name": "new-markab",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "localtunnel": "^2.0.2",
+    "vite": "^5.4.21"
+  },
+  "dependencies": {
+    "framer-motion": "^12.38.0",
+    "lucide-react": "^1.13.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "telegraf": "^4.16.3"
+  }
+}

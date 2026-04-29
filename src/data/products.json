@@ -1,0 +1,86 @@
+[
+  {
+    "id": "iphone-15-pro-max",
+    "name": "iPhone 15 Pro Max",
+    "price": "$1199",
+    "images": ["/assets/15pm-1.png", "/assets/15pm-2.png"],
+    "specs": {
+      "storage": "256GB / 512GB / 1TB",
+      "battery": "100%",
+      "condition": "New",
+      "chip": "A17 Pro",
+      "camera": "48MP Main / 5x Telephoto"
+    },
+    "liked": false
+  },
+  {
+    "id": "iphone-15-pro",
+    "name": "iPhone 15 Pro",
+    "price": "$999",
+    "images": ["/assets/15p-1.png", "/assets/15p-2.png"],
+    "specs": {
+      "storage": "128GB / 256GB / 512GB / 1TB",
+      "battery": "100%",
+      "condition": "New",
+      "chip": "A17 Pro",
+      "camera": "48MP Main / 3x Telephoto"
+    },
+    "liked": false
+  },
+  {
+    "id": "iphone-14-pro",
+    "name": "iPhone 14 Pro",
+    "price": "$849",
+    "images": ["/assets/14p-1.png", "/assets/14p-2.png"],
+    "specs": {
+      "storage": "128GB / 256GB / 512GB",
+      "battery": "98%",
+      "condition": "Used (Excellent)",
+      "chip": "A16 Bionic",
+      "camera": "48MP Main"
+    },
+    "liked": false
+  },
+  {
+    "id": "iphone-13-pro",
+    "name": "iPhone 13 Pro",
+    "price": "$699",
+    "images": ["/assets/13p-1.png", "/assets/13p-2.png"],
+    "specs": {
+      "storage": "128GB / 256GB",
+      "battery": "95%",
+      "condition": "Used (Good)",
+      "chip": "A15 Bionic",
+      "camera": "12MP Triple"
+    },
+    "liked": false
+  },
+  {
+    "id": "iphone-15",
+    "name": "iPhone 15",
+    "price": "$799",
+    "images": ["/assets/15-1.png", "/assets/15-2.png"],
+    "specs": {
+      "storage": "128GB / 256GB",
+      "battery": "100%",
+      "condition": "New",
+      "chip": "A16 Bionic",
+      "camera": "48MP Main"
+    },
+    "liked": false
+  },
+  {
+    "id": "iphone-se-3",
+    "name": "iPhone SE (3rd Gen)",
+    "price": "$429",
+    "images": ["/assets/se3-1.png", "/assets/se3-2.png"],
+    "specs": {
+      "storage": "64GB / 128GB",
+      "battery": "100%",
+      "condition": "New",
+      "chip": "A15 Bionic",
+      "camera": "12MP Wide"
+    },
+    "liked": false
+  }
+]
